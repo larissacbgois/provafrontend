@@ -1,0 +1,179 @@
+/*básico*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color:#EBEBEB;
+  }
+
+/*largura do site*/
+body > * {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/*header*/
+.header {
+  background-color: #21272B;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+/*caixa*/
+.caixa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.barco1 {
+  font-size: 28px;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.luxo {
+  font-size: 22px;
+  font-style: italic;
+  color: #1BB4E8
+}
+
+.aluguel {
+  font-size: 14px;
+  font-style: italic;
+  color: #fff;
+}
+
+/*menu*/
+#azul {color:#1BB4E8;}
+.menu {
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+  color: #fff;
+}
+
+
+/*barco principal*/
+.barco-principal {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+/*barco principal - imagem*/
+.barco-principal-imagem {
+  width: 100%;
+  height: 100%;
+  background-image: url('<img src="C:\Users\laris\OneDrive\Área de Trabalho\Projeto-AluguelIates\ProjetoSite\imagens\barcoprincipal.jpg"/>'); 
+  background-size: cover;
+  background-position: center;
+}
+
+/*Barco principal - texto*/
+.barco-principal-texto {
+  position: absolute;
+  right: 70px;
+  top: 200px;
+  width: 400px;
+  font-size: 14px;
+  background-color:#1A3243;
+  color: #fff;
+  padding: 25px 30px;
+}
+
+#marrom {color: #C6B07F}
+
+.barco2 {
+  justify-content:left;
+  padding:5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/*destinos e nossa frota*/
+.caixa2 {
+  display: flex;
+  gap: 30px;
+  padding: 20px 20px 100px;
+  background-color: #EBEBEB;
+}
+
+.caixa-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  padding: 8px 20px;
+  font-size: 16px;
+  font-style: italic;
+}
+
+
+.destinos-header {
+  background-color: #17aee8;
+}
+
+.frota-header {
+  background-color: #d8b15b;
+}
+
+.destinos-imagem-pequena {
+  font-size: 18px;
+}
+
+
+/*títulos e textos */
+.box h3 {
+  margin: 10px 0 15px;
+  font-size: 16px;
+  font-style: italic;
+font-weight: bold;
+}
+
+.box p {
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+/*destinos - imagem*/
+.destinos-imagem {
+  margin-top: 30px;
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+
+/*fota - imagens*/
+.frota-imagem-pequena {
+  font-size: 18px;
+}
+
+.frota-imagens {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+
+/*footer*/
+.footer {
+  background-color: #d9d9d9;
+  font-size: 12px;
+  padding: 10px 20px;
+  color: #555;
+}
